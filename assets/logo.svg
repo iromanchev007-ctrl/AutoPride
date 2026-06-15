@@ -1,40 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="АвтоПрайд эмблема">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 420" width="440" height="420" role="img" aria-label="АвтоПрайд эмблема — лев в прыжке">
   <defs>
-    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="org" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ff8a33"/>
       <stop offset="1" stop-color="#ff6b00"/>
     </linearGradient>
   </defs>
+
   <!-- рамка -->
-  <rect x="4" y="4" width="112" height="112" rx="18" fill="#0d0d0d" stroke="url(#orange)" stroke-width="4"/>
-  <!-- слово AUTO -->
-  <text x="60" y="30" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="15" letter-spacing="3" fill="url(#orange)">AUTO</text>
-  <!-- лев в прыжке (стилизованный) -->
-  <g fill="url(#orange)">
-    <path d="M30 78
-             c2-6 4-12 9-16
-             c-3-2-6-1-9 1
-             c1-4 4-7 8-8
-             c-2-3-1-7 1-9
-             c2 3 5 4 8 3
-             c3 5 9 7 15 7
-             c8 0 15-3 22-8
-             c4-3 8-6 13-6
-             c-3 4-7 7-11 9
-             c5 0 9 2 12 6
-             c-4 0-8 0-11 2
-             c4 3 6 7 6 12
-             c-4-3-8-5-13-5
-             c2 5 2 10 0 15
-             c-3-4-6-7-10-9
-             c-3 4-7 6-12 7
-             c-6 1-12 0-17-3
-             c-4-2-8-1-11 2
-             c1-5 4-9 8-12
-             c-3-1-6-1-8 1z"/>
+  <rect x="10" y="10" width="420" height="400" rx="34" fill="#0d0d0d"/>
+  <rect x="10" y="10" width="420" height="400" rx="34" fill="none" stroke="url(#org)" stroke-width="7"/>
+
+  <!-- AUTO -->
+  <text x="220" y="92" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="54" letter-spacing="14" fill="url(#org)">AUTO</text>
+  <!-- разделитель -->
+  <rect x="120" y="330" width="200" height="5" rx="2.5" fill="url(#org)"/>
+  <!-- PRIDE -->
+  <text x="222" y="398" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="52" letter-spacing="13" fill="url(#org)">PRIDE</text>
+
+  <g fill="url(#org)">
+    <!-- хвост дугой влево-вверх с кисточкой -->
+    <path d="M 140 244 C 108 222 78 202 64 160"
+          fill="none" stroke="url(#org)" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 64 160 l -11 -15 l 13 5 l -4 -16 l 10 13 l 5 -15 l 2 17 l 12 -7 l -8 16 z"/>
+
+    <!-- тело льва в прыжке (вправо-вверх) -->
+    <path d="
+      M 398 182
+      L 384 170
+      L 374 160
+      L 366 140
+      L 356 154
+      L 348 132
+      L 336 150
+      L 324 130
+      L 312 149
+      L 300 132
+      L 288 152
+      L 260 162
+      L 220 182
+      L 185 204
+      L 158 224
+      L 140 240
+      L 126 250
+      L 112 278
+      L 98 302
+      L 90 318
+      L 106 320
+      L 118 296
+      L 130 270
+      L 140 250
+      L 150 252
+      L 150 284
+      L 150 308
+      L 152 322
+      L 168 322
+      L 166 292
+      L 162 264
+      L 168 246
+      L 202 234
+      L 238 224
+      L 270 214
+      L 278 218
+      L 288 250
+      L 298 282
+      L 302 308
+      L 318 308
+      L 318 278
+      L 312 246
+      L 308 216
+      L 318 210
+      L 334 240
+      L 350 268
+      L 360 292
+      L 376 288
+      L 370 260
+      L 358 232
+      L 346 206
+      L 354 196
+      L 366 182
+      L 378 176
+      L 390 178
+      Z"/>
   </g>
-  <!-- грива акцент -->
-  <circle cx="44" cy="58" r="3.5" fill="#0d0d0d"/>
-  <!-- слово PRIDE -->
-  <text x="60" y="106" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="15" letter-spacing="3" fill="url(#orange)">PRIDE</text>
+  <!-- глаз -->
+  <circle cx="372" cy="166" r="4" fill="#0d0d0d"/>
 </svg>

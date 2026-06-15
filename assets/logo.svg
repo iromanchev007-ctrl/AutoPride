@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="АвтоПрайд эмблема">
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a33"/>
+      <stop offset="1" stop-color="#ff6b00"/>
+    </linearGradient>
+  </defs>
+  <!-- рамка -->
+  <rect x="4" y="4" width="112" height="112" rx="18" fill="#0d0d0d" stroke="url(#orange)" stroke-width="4"/>
+  <!-- слово AUTO -->
+  <text x="60" y="30" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="15" letter-spacing="3" fill="url(#orange)">AUTO</text>
+  <!-- лев в прыжке (стилизованный) -->
+  <g fill="url(#orange)">
+    <path d="M30 78
+             c2-6 4-12 9-16
+             c-3-2-6-1-9 1
+             c1-4 4-7 8-8
+             c-2-3-1-7 1-9
+             c2 3 5 4 8 3
+             c3 5 9 7 15 7
+             c8 0 15-3 22-8
+             c4-3 8-6 13-6
+             c-3 4-7 7-11 9
+             c5 0 9 2 12 6
+             c-4 0-8 0-11 2
+             c4 3 6 7 6 12
+             c-4-3-8-5-13-5
+             c2 5 2 10 0 15
+             c-3-4-6-7-10-9
+             c-3 4-7 6-12 7
+             c-6 1-12 0-17-3
+             c-4-2-8-1-11 2
+             c1-5 4-9 8-12
+             c-3-1-6-1-8 1z"/>
+  </g>
+  <!-- грива акцент -->
+  <circle cx="44" cy="58" r="3.5" fill="#0d0d0d"/>
+  <!-- слово PRIDE -->
+  <text x="60" y="106" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="15" letter-spacing="3" fill="url(#orange)">PRIDE</text>
+</svg>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>АвтоПрайд — Онлайн-запись в автосервис в Саратове | Диагностика, ремонт, обслуживание</title>
+  <meta name="description" content="АвтоПрайд — автотехцентр в Саратове. Онлайн-запись: оставьте марку, модель и симптомы, заявка сразу придёт менеджеру. Диагностика, обслуживание, ремонт, заправка кондиционера. ул. Горького, 81/2." />
+  <meta name="keywords" content="автосервис Саратов, автотехцентр, диагностика, ремонт авто, заправка кондиционера, онлайн запись автосервис, АвтоПрайд" />
+  <meta name="author" content="АвтоПрайд" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://autopride.example/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="АвтоПрайд — Онлайн-запись в автосервис в Саратове" />
+  <meta property="og:description" content="Оставьте марку, модель и симптомы — заявка сразу придёт менеджеру. Диагностика, обслуживание, ремонт." />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:site_name" content="АвтоПрайд" />
+  <meta name="theme-color" content="#0d0d0d" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- SEO: структурированные данные локального бизнеса -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "АвтоПрайд",
+    "image": "assets/logo.svg",
+    "description": "Автотехцентр в Саратове: диагностика, обслуживание, ремонт, заправка кондиционера. Онлайн-запись на сайте.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. имени А.М. Горького, 81/2",
+      "addressLocality": "Саратов",
+      "addressCountry": "RU"
+    },
+    "telephone": "+79085444773",
+    "openingHours": "Mo-Su 09:00-21:00",
+    "priceRange": "₽₽"
+  }
+  </script>
+</head>
+<body>
+  <!-- ХЕДЕР -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="brand" aria-label="АвтоПрайд — на главную">
+        <img src="assets/logo.svg" alt="Логотип АвтоПрайд" class="brand__logo" width="48" height="48" />
+        <span class="brand__name">Авто<span class="accent">Прайд</span></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#about" class="nav__link">О нас</a>
+        <a href="#advantages" class="nav__link">Преимущества</a>
+        <a href="#services" class="nav__link">Услуги</a>
+        <a href="#booking" class="nav__link">Запись</a>
+        <a href="#contacts" class="nav__link">Контакты</a>
+        <a href="#booking" class="btn btn--primary btn--sm nav__cta">Записаться</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" id="hero">
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow reveal">Автотехцентр в Саратове</p>
+        <h1 class="hero__title reveal">
+          Онлайн-запись в автосервис <span class="accent">АвтоПрайд</span>
+        </h1>
+        <p class="hero__subtitle reveal">
+          Оставьте марку, модель и симптомы — заявка сразу придёт менеджеру.
+          Перезвоним, согласуем время и рассчитаем стоимость.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#booking" class="btn btn--primary">Записаться онлайн</a>
+          <a href="tel:+79085444773" class="btn btn--ghost">📞 Позвонить</a>
+          <a href="https://t.me/autopridesar" target="_blank" rel="noopener" class="btn btn--ghost">Telegram</a>
+        </div>
+        <ul class="hero__badges reveal">
+          <li>✔ Диагностика</li>
+          <li>✔ Обслуживание</li>
+          <li>✔ Ремонт</li>
+          <li>❄ Заправка A/C</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- О КОМПАНИИ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">О компании</span>
+          <h2 class="section__title">Автосервис, которому доверяют</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              <strong>АвтоПрайд</strong> — современный автотехцентр в Саратове.
+              Мы выполняем полный спектр работ: компьютерную и ходовую диагностику,
+              плановое обслуживание, ремонт узлов и агрегатов, а также заправку
+              автокондиционеров на итальянском оборудовании BrainBee.
+            </p>
+            <p>
+              Работаем честно и прозрачно: перед началом работ согласовываем стоимость
+              запчастей и обслуживания. Никаких навязанных услуг — только то, что
+              действительно нужно вашему автомобилю.
+            </p>
+          </div>
+          <div class="about__stats reveal">
+            <div class="stat"><span class="stat__num">10+</span><span class="stat__label">лет опыта команды</span></div>
+            <div class="stat"><span class="stat__num">7/7</span><span class="stat__label">дней в неделю</span></div>
+            <div class="stat"><span class="stat__num">100%</span><span class="stat__label">прозрачные цены</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРЕИМУЩЕСТВА -->
+    <section class="section advantages" id="advantages">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">Почему мы</span>
+          <h2 class="section__title">Наши преимущества</h2>
+        </div>
+        <div class="cards">
+          <article class="card adv reveal">
+            <div class="adv__icon">⚙️</div>
+            <h3>Современное оборудование</h3>
+            <p>Диагностика на профессиональном оборудовании BrainBee и точный подбор запчастей.</p>
+          </article>
+          <article class="card adv reveal">
+            <div class="adv__icon">💬</div>
+            <h3>Прозрачные цены</h3>
+            <p>Стоимость согласуем заранее. Вы платите только за выполненные работы.</p>
+          </article>
+          <article class="card adv reveal">
+            <div class="adv__icon">⏱️</div>
+            <h3>Быстро и удобно</h3>
+            <p>Онлайн-запись за минуту. Менеджер перезвонит и подберёт удобное время.</p>
+          </article>
+          <article class="card adv reveal">
+            <div class="adv__icon">🛡️</div>
+            <h3>Гарантия на работы</h3>
+            <p>Отвечаем за качество ремонта и используем проверенные материалы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- УСЛУГИ И ЦЕНЫ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">Услуги и цены</span>
+          <h2 class="section__title">Что мы делаем</h2>
+          <p class="section__lead">Цены указаны «от». Точную стоимость рассчитаем после диагностики.</p>
+        </div>
+        <div class="cards services__grid">
+          <article class="card service reveal">
+            <h3 class="service__name">Диагностика ходовой части</h3>
+            <p class="service__desc">Полная диагностика ходовой части вашего автомобиля с ценами на запчасти и обслуживание.</p>
+            <div class="service__price">от <span>300 ₽</span></div>
+            <a href="#booking" class="service__link" data-service="Диагностика ходовой части">Записаться →</a>
+          </article>
+
+          <article class="card service reveal">
+            <h3 class="service__name">Заправка кондиционера</h3>
+            <p class="service__desc">Диагностика и заправка автокондиционера на итальянском оборудовании BrainBee. Фреон R134a, масло PAG.</p>
+            <div class="service__price">от <span>2 500 ₽</span></div>
+            <a href="#booking" class="service__link" data-service="Заправка кондиционера">Записаться →</a>
+          </article>
+
+          <article class="card service reveal">
+            <h3 class="service__name">Компьютерная диагностика</h3>
+            <p class="service__desc">Считывание ошибок, проверка электронных систем и датчиков, рекомендации по устранению неисправностей.</p>
+            <div class="service__price">от <span>500 ₽</span></div>
+            <a href="#booking" class="service__link" data-service="Компьютерная диагностика">Записаться →</a>
+          </article>
+
+          <article class="card service reveal">
+            <h3 class="service__name">Замена масла и ТО</h3>
+            <p class="service__desc">Плановое техническое обслуживание: замена масла, фильтров и расходников по регламенту.</p>
+            <div class="service__price">от <span>800 ₽</span></div>
+            <a href="#booking" class="service__link" data-service="Замена масла и ТО">Записаться →</a>
+          </article>
+
+          <article class="card service reveal">
+            <h3 class="service__name">Ремонт ходовой части</h3>
+            <p class="service__desc">Замена амортизаторов, рычагов, сайлентблоков, ступичных подшипников и других элементов подвески.</p>
+            <div class="service__price">от <span>1 000 ₽</span></div>
+            <a href="#booking" class="service__link" data-service="Ремонт ходовой части">Записаться →</a>
+          </article>
+
+          <article class="card service reveal">
+            <h3 class="service__name">Ремонт двигателя</h3>
+            <p class="service__desc">Диагностика и ремонт ДВС, замена ГРМ, устранение течей и восстановление мощности.</p>
+            <div class="service__price">от <span>1 500 ₽</span></div>
+            <a href="#booking" class="service__link" data-service="Ремонт двигателя">Записаться →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОСТАВИТЬ ЗАЯВКУ -->
+    <section class="section booking" id="booking">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">Онлайн-запись</span>
+          <h2 class="section__title">Оставить заявку</h2>
+          <p class="section__lead">Заполните форму — заявка сразу придёт менеджеру в Telegram. Мы перезвоним в ближайшее время.</p>
+        </div>
+
+        <form class="form reveal" id="bookingForm" novalidate>
+          <div class="form__row">
+            <div class="form__group">
+              <label for="name">Имя *</label>
+              <input type="text" id="name" name="name" placeholder="Как к вам обращаться" required />
+            </div>
+            <div class="form__group">
+              <label for="phone">Телефон *</label>
+              <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required />
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+            </div>
+            <div class="form__group">
+              <label for="service">Услуга</label>
+              <select id="service" name="service">
+                <option value="">Выберите услугу</option>
+                <option>Диагностика ходовой части</option>
+                <option>Заправка кондиционера</option>
+                <option>Компьютерная диагностика</option>
+                <option>Замена масла и ТО</option>
+                <option>Ремонт ходовой части</option>
+                <option>Ремонт двигателя</option>
+                <option>Другое</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form__row">
+            <div class="form__group">
+              <label for="brand">Марка автомобиля</label>
+              <select id="brand" name="brand">
+                <option value="">Выберите марку</option>
+              </select>
+              <input type="text" id="brandManual" name="brandManual" class="form__manual hidden" placeholder="Введите марку вручную" />
+            </div>
+            <div class="form__group">
+              <label for="model">Модель автомобиля</label>
+              <select id="model" name="model" disabled>
+                <option value="">Сначала выберите марку</option>
+              </select>
+              <input type="text" id="modelManual" name="modelManual" class="form__manual hidden" placeholder="Введите модель вручную" />
+            </div>
+          </div>
+
+          <div class="form__group">
+            <label for="comment">Комментарий / симптомы</label>
+            <textarea id="comment" name="comment" rows="4" placeholder="Опишите, что беспокоит: посторонний звук, не заводится, нужна замена масла и т.д."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block" id="submitBtn">Отправить заявку</button>
+          <p class="form__note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+
+          <div class="form__success hidden" id="formSuccess">
+            ✅ Спасибо! Мы свяжемся с вами в ближайшее время.
+          </div>
+          <div class="form__error hidden" id="formError">
+            ⚠️ Не удалось отправить заявку. Позвоните нам: <a href="tel:+79085444773">+7 (908) 544-47-73</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- АДРЕС -->
+    <section class="section address" id="address">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">Как нас найти</span>
+          <h2 class="section__title">Адрес и время работы</h2>
+        </div>
+        <div class="address__grid">
+          <div class="address__info reveal">
+            <div class="address__item">
+              <span class="address__icon">📍</span>
+              <div>
+                <h3>Адрес</h3>
+                <p>ул. имени А.М. Горького, 81/2, Саратов</p>
+              </div>
+            </div>
+            <div class="address__item">
+              <span class="address__icon">🕒</span>
+              <div>
+                <h3>Время работы</h3>
+                <p>Каждый день: 9:00 — 21:00</p>
+              </div>
+            </div>
+            <div class="address__item">
+              <span class="address__icon">📞</span>
+              <div>
+                <h3>Телефоны</h3>
+                <p><a href="tel:+79085444773">+7 (908) 544-47-73</a></p>
+                <p><a href="tel:+78452902722">+7 (8452) 90-27-22</a></p>
+              </div>
+            </div>
+            <a href="#booking" class="btn btn--primary">Записаться онлайн</a>
+          </div>
+          <div class="address__map reveal">
+            <iframe
+              title="АвтоПрайд на карте — ул. Горького, 81/2, Саратов"
+              src="https://yandex.ru/map-widget/v1/?ll=46.013361%2C51.531750&mode=search&text=%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%93%D0%BE%D1%80%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C%2081%2F2&z=17"
+              width="100%" height="100%" frameborder="0" allowfullscreen loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- СВЯЗЬ -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__tag">Связь</span>
+          <h2 class="section__title">Свяжитесь с нами</h2>
+        </div>
+        <div class="cards contacts__grid">
+          <a href="tel:+79085444773" class="card contact reveal">
+            <span class="contact__icon">📱</span>
+            <span class="contact__label">Мобильный</span>
+            <span class="contact__value">+7 (908) 544-47-73</span>
+          </a>
+          <a href="tel:+78452902722" class="card contact reveal">
+            <span class="contact__icon">📞</span>
+            <span class="contact__label">Мобильный</span>
+            <span class="contact__value">+7 (8452) 90-27-22</span>
+          </a>
+          <a href="https://t.me/autopridesar" target="_blank" rel="noopener" class="card contact reveal">
+            <span class="contact__icon">✈️</span>
+            <span class="contact__label">Telegram</span>
+            <span class="contact__value">@autopridesar</span>
+          </a>
+          <a href="mailto:XXX@autopride.ru" class="card contact reveal">
+            <span class="contact__icon">✉️</span>
+            <span class="contact__label">Email</span>
+            <span class="contact__value">XXX@autopride.ru</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a href="#hero" class="brand">
+          <img src="assets/logo.svg" alt="Логотип АвтоПрайд" class="brand__logo" width="40" height="40" />
+          <span class="brand__name">Авто<span class="accent">Прайд</span></span>
+        </a>
+        <p class="footer__about">Автотехцентр в Саратове. Диагностика, обслуживание и ремонт автомобилей.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Контакты</h4>
+        <p><a href="tel:+79085444773">+7 (908) 544-47-73</a></p>
+        <p><a href="tel:+78452902722">+7 (8452) 90-27-22</a></p>
+        <p><a href="https://t.me/autopridesar" target="_blank" rel="noopener">Telegram: @autopridesar</a></p>
+        <p><a href="mailto:XXX@autopride.ru">XXX@autopride.ru</a></p>
+      </div>
+      <div class="footer__col">
+        <h4>Адрес</h4>
+        <p>ул. имени А.М. Горького, 81/2, Саратов</p>
+        <p>Ежедневно: 9:00 — 21:00</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© <span id="year"></span> АвтоПрайд. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

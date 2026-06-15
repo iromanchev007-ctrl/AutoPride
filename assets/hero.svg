@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161616"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="car" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2a2a"/>
+      <stop offset="1" stop-color="#121212"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#ff6b00" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#ff6b00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <!-- диагональные акцентные полосы -->
+  <g opacity="0.06" stroke="#ffffff" stroke-width="2">
+    <line x1="0" y1="200" x2="1600" y2="500"/>
+    <line x1="0" y1="350" x2="1600" y2="650"/>
+    <line x1="0" y1="500" x2="1600" y2="800"/>
+  </g>
+
+  <!-- дорога -->
+  <rect x="0" y="700" width="1600" height="200" fill="#0d0d0d"/>
+  <g stroke="#ff6b00" stroke-width="6" opacity="0.5" stroke-dasharray="60 40">
+    <line x1="0" y1="800" x2="1600" y2="800"/>
+  </g>
+
+  <!-- силуэт спортивного авто -->
+  <g transform="translate(820,420)">
+    <path fill="url(#car)" stroke="#ff6b00" stroke-width="3" d="
+      M0 200
+      C20 130 80 110 160 105
+      C220 60 320 40 420 50
+      C520 58 580 90 640 110
+      C720 120 760 150 770 200
+      L760 240
+      L20 240
+      Z"/>
+    <!-- окна -->
+    <path fill="#0a0a0a" d="M200 105 C250 70 330 58 410 64 C470 70 510 90 540 108 Z"/>
+    <!-- колёса -->
+    <circle cx="200" cy="240" r="60" fill="#0d0d0d" stroke="#ff6b00" stroke-width="6"/>
+    <circle cx="200" cy="240" r="26" fill="#1f1f1f"/>
+    <circle cx="600" cy="240" r="60" fill="#0d0d0d" stroke="#ff6b00" stroke-width="6"/>
+    <circle cx="600" cy="240" r="26" fill="#1f1f1f"/>
+    <!-- фара -->
+    <ellipse cx="745" cy="160" rx="22" ry="12" fill="#ff8a33"/>
+  </g>
+</svg>
